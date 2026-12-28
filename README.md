@@ -1,142 +1,128 @@
-
-<!-- ANIMATED HEADER -->
+<!-- HEADER -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:020617,50:075985,100:2563EB&height=220&section=header&text=DHIVYA%20KUMARAN&fontSize=48&fontColor=ffffff&fontAlignY=38&animation=fadeIn&desc=SOFTWARE%20DEVELOPER%20%7C%20TECH%20ENTHUSIAST&descAlignY=60&descSize=17" width="100%"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:A7F3D0,50:BAE6FD,100:DDD6FE&height=230&section=header&text=Dhivya%20Kumaran&fontSize=52&fontColor=1E293B&fontAlignY=38&animation=fadeIn&desc=Software%20Developer%20%E2%80%A2%20Full%20Stack%20%E2%80%A2%20AI%20Enthusiast&descAlignY=60&descSize=18" width="100%" alt="Dhivya Kumaran, software developer"/>
 </p>
 
-<!-- TYPING ANIMATION -->
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=2500&pause=800&color=38BDF8&center=true&vCenter=true&width=650&lines=Welcome+to+my+GitHub!;Java+Developer+in+Progress;Full+Stack+Web+Developer;AI+%26+Automation+Enthusiast;Turning+Ideas+Into+Reality+%F0%9F%9A%80" />
+  <img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=500&size=22&duration=2800&pause=900&color=7C3AED&center=true&vCenter=true&width=650&lines=Hi+there%2C+welcome+to+my+GitHub+%F0%9F%8C%B8;Java+developer+in+progress;Building+full+stack+web+apps;Exploring+AI+and+automation;Turning+ideas+into+reality+%F0%9F%9A%80" alt="Typing introduction"/>
 </p>
 
-<!-- PROFILE VIEWS -->
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=Dhivya-web-maker&label=PROFILE+VIEWS&color=0284c7&style=for-the-badge"/>
-  <img src="https://img.shields.io/github/followers/Dhivya-web-maker?label=FOLLOWERS&style=for-the-badge&color=1d4ed8"/>
+  <img src="https://komarev.com/ghpvc/?username=Dhivya-web-maker&label=Profile+views&color=8B5CF6&style=flat-square" alt="Profile views"/>
+  <img src="https://img.shields.io/github/followers/Dhivya-web-maker?label=Followers&style=flat-square&color=0EA5E9" alt="Followers"/>
 </p>
 
 ---
 
-<h2 align="center">⚡ ABOUT ME</h2>
+## 🌷 About Me
 
-<p align="center">
-  <b>Hey! I'm Dhivya Kumaran 👋</b><br/>
-  B.Tech Information Technology Student<br/>
-  Aspiring Software Developer | Problem Solver | Lifelong Learner
-</p>
+I'm a **B.Tech Information Technology** student at **SMVEC**, working towards a career in software engineering. I enjoy solving problems, building for the web and learning something new along the way.
 
-- 🎓 Information Technology student at SMVEC
-- 💻 Passionate about Java and Full Stack Development
-- 🤖 Exploring AI-powered applications
-- 🎨 Interested in UI/UX and creative technology
-- 🌱 Currently learning Java, DSA and System Design
-- 🎯 Working towards software engineering placements
+- 💻 Passionate about **Java** and **Full Stack Development**
+- 🤖 Exploring **AI-powered applications**
+- 🎨 Interested in **UI/UX** and creative technology
+- 🌱 Currently learning **Java, DSA and System Design**
+- 🎯 Preparing for **software engineering placements**
 
 ---
 
-<h2 align="center">💻 TECH UNIVERSE</h2>
-
-<h3 align="center">Programming Languages</h3>
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=java,python,js,mysql&theme=dark"/>
-</p>
-
-<h3 align="center">Frontend Development</h3>
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=html,css,react,tailwind,vite&theme=dark"/>
-</p>
-
-<h3 align="center">Backend & Database</h3>
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,mysql,supabase&theme=dark"/>
-</p>
-
-<h3 align="center">Tools & Technologies</h3>
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,figma,postman,aws&theme=dark"/>
-</p>
-
----
-
-<h2 align="center">🚀 PROJECTS THAT I'M BUILDING</h2>
+## 🧰 Tech Stack
 
 <table align="center">
-<tr>
-<td width="50%">
-<h3 align="center">📋 Task Manager</h3>
-<p align="center">A smart task management application with filtering and tracking.</p>
-<p align="center"><b>React | Vite | JavaScript</b></p>
-<p align="center"><a href="https://github.com/Dhivya-web-maker/task-manager">VIEW PROJECT ↗</a></p>
-</td>
-<td width="50%">
-<h3 align="center">🆘 Crisis Couch</h3>
-<p align="center">An emergency assistance platform with AI-powered support.</p>
-<p align="center"><b>React | Node.js | Gemini</b></p>
-<p align="center"><a href="https://github.com/Dhivya-web-maker/crisis-couch">VIEW PROJECT ↗</a></p>
-</td>
-</tr>
-<tr>
-<td width="50%">
-<h3 align="center">🏥 Healthcare Caching</h3>
-<p align="center">Improving healthcare record retrieval using caching.</p>
-<p align="center"><b>Valkey | MySQL | REST API</b></p>
-</td>
-<td width="50%">
-<h3 align="center">🤖 AI Community Intelligence</h3>
-<p align="center">AI-powered community summaries and insights.</p>
-<p align="center"><b>AI | Python | Valkey</b></p>
-</td>
-</tr>
+  <tr>
+    <td align="center"><b>Languages</b></td>
+    <td><img src="https://skillicons.dev/icons?i=java,python,js&theme=light" alt="Java, Python, JavaScript"/></td>
+  </tr>
+  <tr>
+    <td align="center"><b>Frontend</b></td>
+    <td><img src="https://skillicons.dev/icons?i=html,css,react,tailwind,vite&theme=light" alt="HTML, CSS, React, Tailwind, Vite"/></td>
+  </tr>
+  <tr>
+    <td align="center"><b>Backend & Data</b></td>
+    <td><img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,mysql,supabase&theme=light" alt="Node.js, Express, MongoDB, MySQL, Supabase"/></td>
+  </tr>
+  <tr>
+    <td align="center"><b>Tools</b></td>
+    <td><img src="https://skillicons.dev/icons?i=git,github,vscode,figma,postman,aws&theme=light" alt="Git, GitHub, VS Code, Figma, Postman, AWS"/></td>
+  </tr>
 </table>
 
 ---
 
-<h2 align="center">📊 GITHUB COMMAND CENTER</h2>
+## 🚀 Featured Projects
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>📋 Task Manager</h3>
+      <p>A smart task management app with filtering and tracking.</p>
+      <p><code>React</code> <code>Vite</code> <code>JavaScript</code></p>
+      <a href="https://github.com/Dhivya-web-maker/task-manager">View project →</a>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🆘 Crisis Couch</h3>
+      <p>An emergency assistance platform with AI-powered support.</p>
+      <p><code>React</code> <code>Node.js</code> <code>Gemini</code></p>
+      <a href="https://github.com/Dhivya-web-maker/crisis-couch">View project →</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🏥 Healthcare Caching</h3>
+      <p>Faster healthcare record retrieval using caching.</p>
+      <p><code>Valkey</code> <code>MySQL</code> <code>REST API</code></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🤖 AI Community Intelligence</h3>
+      <p>AI-powered community summaries and insights.</p>
+      <p><code>AI</code> <code>Python</code> <code>Valkey</code></p>
+    </td>
+  </tr>
+</table>
+
+---
+
+## 📊 GitHub Activity
 
 <p align="center">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=Dhivya-web-maker&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github"/>
-  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Dhivya-web-maker&layout=compact&theme=tokyonight&hide_border=true"/>
+  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=Dhivya-web-maker&show_icons=true&hide_border=true&bg_color=F5F3FF&title_color=7C3AED&icon_color=0EA5E9&text_color=334155" alt="GitHub stats"/>
+  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Dhivya-web-maker&layout=compact&hide_border=true&bg_color=F0F9FF&title_color=7C3AED&text_color=334155" alt="Top languages"/>
 </p>
 
 <p align="center">
-  <img width="75%" src="https://streak-stats.demolab.com?user=Dhivya-web-maker&theme=tokyonight&hide_border=true"/>
+  <img width="75%" src="https://streak-stats.demolab.com?user=Dhivya-web-maker&hide_border=true&background=F5F3FF&ring=8B5CF6&fire=F472B6&currStreakLabel=7C3AED&sideLabels=334155&currStreakNum=334155&sideNums=334155&dates=64748B" alt="Contribution streak"/>
+</p>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Dhivya-web-maker/Dhivya-web-maker/output/github-contribution-grid-snake-dark.svg"/>
+    <img width="100%" src="https://raw.githubusercontent.com/Dhivya-web-maker/Dhivya-web-maker/output/github-contribution-grid-snake.svg" alt="Contribution snake animation"/>
+  </picture>
 </p>
 
 ---
 
-<h2 align="center">🐍 MY CONTRIBUTION JOURNEY</h2>
+## 🏆 Achievements
 
-<p align="center">
-  <img src="https://raw.githubusercontent.com/Dhivya-web-maker/Dhivya-web-maker/output/github-contribution-grid-snake-dark.svg" width="100%" alt="Contribution snake animation"/>
-</p>
-
----
-
-<h2 align="center">🏆 ACHIEVEMENTS</h2>
-
-<p align="center">
-  🥈 2nd Place – Mathematics Paper Presentation<br/>
-  🎓 Akamai Foundation of Excellence Scholarship (2025)<br/>
-  💻 UI/UX & Web Development Internship
-</p>
+- 🎓 **Akamai Foundation of Excellence Scholarship** (2025)
+- 🥈 **2nd Place**, Mathematics Paper Presentation
+- 💻 **UI/UX & Web Development** Internship
 
 ---
 
-<h2 align="center">🌐 LET'S CONNECT</h2>
+## 🤝 Let's Connect
 
 <p align="center">
   <a href="https://www.linkedin.com/in/dhivya-kumaran-37236a351">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin"/>
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin" alt="LinkedIn"/>
   </a>
   <a href="https://github.com/Dhivya-web-maker">
-    <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github"/>
+    <img src="https://img.shields.io/badge/GitHub-Follow-8B5CF6?style=for-the-badge&logo=github" alt="GitHub"/>
   </a>
 </p>
 
-<p align="center">
-  <b>💙 Code. Create. Innovate. Repeat.</b>
-</p>
+<p align="center"><b>💜 Code. Create. Innovate. Repeat.</b></p>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2563EB,50:075985,100:020617&height=120&section=footer"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:DDD6FE,50:BAE6FD,100:A7F3D0&height=120&section=footer" width="100%" alt=""/>
 </p>
